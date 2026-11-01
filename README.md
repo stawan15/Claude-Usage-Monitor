@@ -21,6 +21,7 @@ Realtime token usage for your AI coding agents, in the menu bar / system tray, s
   | OpenAI Codex CLI | `~/.codex/sessions/**/*.jsonl` | Tokens, plus your **real plan limits** as reported by Codex |
   | OpenCode | `~/.local/share/opencode/opencode.db` | Tokens and OpenCode's own cost for every provider it uses (OpenAI, Gemini, DeepSeek, OpenRouter, …) |
   | Gemini CLI | `~/.gemini/tmp/*/chats/` | Tokens (when session recording is on) |
+  | teveus | `~/.config/teveus/usage.jsonl` | Tokens and cost for every provider teveus talks to (Anthropic, OpenAI, OpenRouter, …) |
 
 - **Breakdowns** for today and the last 7 days: by tool, by model and by project, with input, output, cache-write and cache-read tokens.
 - **Claude Code look:** monospace text, Claude orange, `⏺ ⎿` sections and `████░░` bars. Follows your system's light or dark theme.
@@ -58,6 +59,7 @@ Costs are estimates of what the same usage would cost on the pay-as-you-go API. 
 
 - **Claude models:** priced from Anthropic's published API rates. Cache rates that aren't published use the standard multipliers (cache write 1.25× input, cache read 0.1× input).
 - **OpenCode:** uses the cost that OpenCode itself records.
+- **teveus:** uses the cost teveus records when its provider reports one (e.g. OpenRouter); otherwise the model is priced like any other.
 - **Other models:** show **—** until you add a price. Create `~/.config/claude-monitor/pricing.json` with USD per million tokens (the longest matching model-name prefix wins):
 
   ```json

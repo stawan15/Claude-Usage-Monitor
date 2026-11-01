@@ -11,10 +11,11 @@ pub enum Tool {
     Codex,
     OpenCode,
     Gemini,
+    Teveus,
 }
 
 impl Tool {
-    pub const ALL: [Tool; 4] = [Tool::ClaudeCode, Tool::Codex, Tool::OpenCode, Tool::Gemini];
+    pub const ALL: [Tool; 5] = [Tool::ClaudeCode, Tool::Codex, Tool::OpenCode, Tool::Gemini, Tool::Teveus];
 
     pub fn name(self) -> &'static str {
         match self {
@@ -22,6 +23,7 @@ impl Tool {
             Tool::Codex => "Codex",
             Tool::OpenCode => "OpenCode",
             Tool::Gemini => "Gemini CLI",
+            Tool::Teveus => "teveus",
         }
     }
 
