@@ -1,0 +1,20 @@
+image: rust:latest
+
+stages:
+  - test
+
+test:
+  stage: test
+  before_script:
+    - apt-get update
+    - apt-get install -y --no-install-recommends libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev pkg-config
+  script:
+    - cd src-tauri
+    - cargo clippy --all-targets -- -D warnings
+    - cargo test
+  cache:
+    key:
+      files:
+        - src-tauri/Cargo.lock
+    paths:
+      - src-tauri/target/
