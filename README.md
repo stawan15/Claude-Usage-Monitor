@@ -1,3 +1,5 @@
+> **Read-only mirror:** Development happens on [GitLab](https://gitlab.com/sutipojr/Claude-Usage-Monitor). This GitHub repository is mirrored automatically; please open issues and merge requests on GitLab.
+
 # Claude Usage Monitor
 
 Realtime token usage for your AI coding agents, in the menu bar / system tray, styled like Claude Code.
