@@ -82,7 +82,7 @@ Costs are estimates of what the same usage would cost on the pay-as-you-go API. 
 You need [Rust](https://rustup.rs), [Bun](https://bun.sh) (or Node.js) and the [Tauri prerequisites](https://v2.tauri.app/start/prerequisites/) for your OS.
 
 ```sh
-git clone https://github.com/stawan15/Claude-Usage-Monitor.git
+git clone https://gitlab.com/sutipojr/Claude-Usage-Monitor.git
 cd Claude-Usage-Monitor
 bun install
 bun run dev      # run in development
